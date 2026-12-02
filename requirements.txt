@@ -1,0 +1,13 @@
+# Libraries this project needs.
+# Install them all with:  python -m pip install -r requirements.txt
+
+pandas>=2.2          # cleaning, joins, KPIs
+matplotlib           # charts
+seaborn              # nicer statistical charts
+statsmodels          # forecasting (Holt-Winters / SARIMA)
+jupyter              # notebooks
+openpyxl             # read and write Excel files
+requests             # call the FRED API
+python-dotenv        # load the secret API key from .env
+mysql-connector-python  # connect Python to MySQL
+sqlalchemy           # lets pandas read from and write to MySQL
