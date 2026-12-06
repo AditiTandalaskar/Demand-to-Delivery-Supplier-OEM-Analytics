@@ -1,0 +1,13 @@
+month,oem,cars_built_for_next_month,discs_per_vehicle,supplier_share,discs_needed,data_label
+2026-12-01,Tata Motors,73884.0,2,0.4,59107,derived
+2027-01-01,Tata Motors,61453.0,2,0.4,49162,derived
+2027-02-01,Tata Motors,66811.0,2,0.4,53449,derived
+2027-03-01,Tata Motors,65149.0,2,0.4,52119,derived
+2027-04-01,Tata Motors,58761.0,2,0.4,47009,derived
+2027-05-01,Tata Motors,55731.0,2,0.4,44585,derived
+2026-12-01,Mahindra,68269.0,2,0.4,54615,derived
+2027-01-01,Mahindra,60227.0,2,0.4,48182,derived
+2027-02-01,Mahindra,63639.0,2,0.4,50911,derived
+2027-03-01,Mahindra,64098.0,2,0.4,51278,derived
+2027-04-01,Mahindra,59120.0,2,0.4,47296,derived
+2027-05-01,Mahindra,58624.0,2,0.4,46899,derived
