@@ -1,0 +1,27 @@
+month,oem,kind,actual,baseline,holt_winters,forecast,low,high,data_label
+2026-06-01,Tata Motors,backtest,56612.0,36244.0,55130.0,,,,derived
+2026-07-01,Tata Motors,backtest,57925.0,41178.0,58397.0,,,,derived
+2026-08-01,Tata Motors,backtest,57586.0,39758.0,56524.0,,,,derived
+2026-09-01,Tata Motors,backtest,57209.0,43398.0,55344.0,,,,derived
+2026-10-01,Tata Motors,backtest,73493.0,78811.0,81700.0,,,,derived
+2026-11-01,Tata Motors,backtest,65714.0,56483.0,68510.0,,,,derived
+2026-12-01,Tata Motors,forecast,,,,60179.0,57776.0,62582.0,derived
+2027-01-01,Tata Motors,forecast,,,,73884.0,70933.0,76834.0,derived
+2027-02-01,Tata Motors,forecast,,,,61453.0,58999.0,63906.0,derived
+2027-03-01,Tata Motors,forecast,,,,66811.0,64144.0,69479.0,derived
+2027-04-01,Tata Motors,forecast,,,,65149.0,62548.0,67751.0,derived
+2027-05-01,Tata Motors,forecast,,,,58761.0,56415.0,61107.0,derived
+2027-06-01,Tata Motors,forecast,,,,55731.0,53506.0,57957.0,derived
+2026-06-01,Mahindra,backtest,54802.0,42535.0,55088.0,,,,derived
+2026-07-01,Mahindra,backtest,56507.0,43039.0,56772.0,,,,derived
+2026-08-01,Mahindra,backtest,51324.0,44668.0,58463.0,,,,derived
+2026-09-01,Mahindra,backtest,58226.0,39664.0,56796.0,,,,derived
+2026-10-01,Mahindra,backtest,65544.0,71394.0,74881.0,,,,derived
+2026-11-01,Mahindra,backtest,61799.0,57203.0,67614.0,,,,derived
+2026-12-01,Mahindra,forecast,,,,54455.0,50733.0,58177.0,derived
+2027-01-01,Mahindra,forecast,,,,68269.0,63602.0,72935.0,derived
+2027-02-01,Mahindra,forecast,,,,60227.0,56110.0,64343.0,derived
+2027-03-01,Mahindra,forecast,,,,63639.0,59289.0,67989.0,derived
+2027-04-01,Mahindra,forecast,,,,64098.0,59716.0,68479.0,derived
+2027-05-01,Mahindra,forecast,,,,59120.0,55079.0,63161.0,derived
+2027-06-01,Mahindra,forecast,,,,58624.0,54616.0,62631.0,derived
