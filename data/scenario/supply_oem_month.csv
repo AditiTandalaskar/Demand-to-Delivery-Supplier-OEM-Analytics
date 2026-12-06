@@ -1,0 +1,59 @@
+month,oem,demand_source,discs_needed,discs_ordered,discs_received,fill_rate_pct,in_full,on_time,otif,opening_stock,closing_stock,safety_stock,stock_cover_days,below_safety_stock,stockout_units,gap_cause,data_label
+2025-01-01,Tata Motors,actual,31898,31898,31898,100.0,True,True,True,7443,7443,7443,7.0,False,0,No gap,scenario
+2025-01-01,Mahindra,actual,33126,33126,33126,100.0,True,True,True,7729,7729,7729,7.0,False,0,No gap,scenario
+2025-02-01,Tata Motors,actual,40308,42270,42270,100.0,True,True,True,7443,9405,9405,7.0,False,0,No gap,scenario
+2025-02-01,Mahindra,actual,38250,39446,39446,100.0,True,True,True,7729,8925,8925,7.0,False,0,No gap,scenario
+2025-03-01,Tata Motors,actual,36885,36086,36086,100.0,True,True,True,9405,8606,8606,7.0,False,0,No gap,scenario
+2025-03-01,Mahindra,actual,40405,40908,40908,100.0,True,True,True,8925,9428,9428,7.0,False,0,No gap,scenario
+2025-04-01,Tata Motors,actual,30803,29384,29384,100.0,True,True,True,8606,7187,7187,7.0,False,0,No gap,scenario
+2025-04-01,Mahindra,actual,36485,35570,35570,100.0,True,True,True,9428,8513,8513,7.0,False,0,No gap,scenario
+2025-05-01,Tata Motors,actual,28995,28574,28574,100.0,True,True,True,7187,6766,6766,7.0,False,0,No gap,scenario
+2025-05-01,Mahindra,actual,34028,33455,33455,100.0,True,True,True,8513,7940,7940,7.0,False,0,No gap,scenario
+2025-06-01,Tata Motors,actual,32942,33862,33862,100.0,True,True,True,6766,7686,7686,7.0,False,0,No gap,scenario
+2025-06-01,Mahindra,actual,34431,34525,34525,100.0,True,True,True,7940,8034,8034,7.0,False,0,No gap,scenario
+2025-07-01,Tata Motors,actual,31806,31541,31541,100.0,True,True,True,7686,7421,7421,7.0,False,0,No gap,scenario
+2025-07-01,Mahindra,actual,35734,36038,36038,100.0,True,True,True,8034,8338,8338,7.0,False,0,No gap,scenario
+2025-08-01,Tata Motors,actual,34718,35398,35398,100.0,True,True,True,7421,8101,8101,7.0,False,0,No gap,scenario
+2025-08-01,Mahindra,actual,31731,30797,30797,100.0,True,True,True,8338,7404,7404,7.0,False,0,No gap,scenario
+2025-09-01,Tata Motors,actual,63049,69659,59344,85.2,False,False,False,8101,4396,14711,2.1,True,0,Capacity (demand above line capacity),scenario
+2025-09-01,Mahindra,actual,57115,63038,53704,85.2,False,False,False,7404,3993,13327,2.1,True,0,Capacity (demand above line capacity),scenario
+2025-10-01,Tata Motors,actual,45186,51333,51333,100.0,True,True,True,4396,10543,10543,7.0,False,0,No gap,scenario
+2025-10-01,Mahindra,actual,45762,52447,52447,100.0,True,True,True,3993,10678,10678,7.0,False,0,No gap,scenario
+2025-11-01,Tata Motors,actual,44141,43898,43898,100.0,True,True,True,10543,10300,10300,7.0,False,0,No gap,scenario
+2025-11-01,Mahindra,actual,39813,38425,38425,100.0,True,True,True,10678,9290,9290,7.0,False,0,No gap,scenario
+2025-12-01,Tata Motors,actual,54353,56735,55192,97.3,False,False,False,10300,11139,12682,6.1,True,0,Machine downtime,scenario
+2025-12-01,Mahindra,actual,52592,55573,54062,97.3,False,False,False,9290,10760,12271,6.1,True,0,Machine downtime,scenario
+2026-01-01,Tata Motors,actual,47114,46968,46968,100.0,True,True,True,11139,10993,10993,7.0,False,0,No gap,scenario
+2026-01-01,Mahindra,actual,44649,44307,44307,100.0,True,True,True,10760,10418,10418,7.0,False,0,No gap,scenario
+2026-02-01,Tata Motors,actual,55060,56914,56126,98.6,False,False,False,10993,12059,12847,6.6,True,0,Machine downtime,scenario
+2026-02-01,Mahindra,actual,52170,53925,53179,98.6,False,False,False,10418,11427,12173,6.6,True,0,Machine downtime,scenario
+2026-03-01,Tata Motors,actual,47325,46308,46308,100.0,True,False,False,12059,11042,11042,7.0,False,0,No gap,scenario
+2026-03-01,Mahindra,actual,46015,45325,45325,100.0,True,False,False,11427,10737,10737,7.0,False,0,No gap,scenario
+2026-04-01,Tata Motors,actual,44334,43637,43637,100.0,True,True,True,11042,10345,10345,7.0,False,0,No gap,scenario
+2026-04-01,Mahindra,actual,41660,40644,40644,100.0,True,True,True,10737,9721,9721,7.0,False,0,No gap,scenario
+2026-05-01,Tata Motors,actual,45290,45513,45513,100.0,True,True,True,10345,10568,10568,7.0,False,0,No gap,scenario
+2026-05-01,Mahindra,actual,43842,44351,44351,100.0,True,True,True,9721,10230,10230,7.0,False,0,No gap,scenario
+2026-06-01,Tata Motors,actual,46340,46585,46585,100.0,True,True,True,10568,10813,10813,7.0,False,0,No gap,scenario
+2026-06-01,Mahindra,actual,45206,45524,45524,100.0,True,True,True,10230,10548,10548,7.0,False,0,No gap,scenario
+2026-07-01,Tata Motors,actual,46069,46005,44573,96.9,False,True,False,10813,9317,10749,6.1,True,0,Quality (extra rejected discs),scenario
+2026-07-01,Mahindra,actual,41059,40091,38844,96.9,False,True,False,10548,8333,9580,6.1,True,0,Quality (extra rejected discs),scenario
+2026-08-01,Tata Motors,actual,45767,47129,47129,100.0,True,True,True,9317,10679,10679,7.0,False,0,No gap,scenario
+2026-08-01,Mahindra,actual,46581,49117,49117,100.0,True,True,True,8333,10869,10869,7.0,False,0,No gap,scenario
+2026-09-01,Tata Motors,actual,58794,61834,59060,95.5,False,False,False,10679,10945,13719,5.6,True,0,Machine downtime,scenario
+2026-09-01,Mahindra,actual,52435,53801,51387,95.5,False,False,False,10869,9821,12235,5.6,True,0,Machine downtime,scenario
+2026-10-01,Tata Motors,actual,52571,53893,53893,100.0,True,False,False,10945,12267,12267,7.0,False,0,No gap,scenario
+2026-10-01,Mahindra,actual,49439,51154,51154,100.0,True,False,False,9821,11536,11536,7.0,False,0,No gap,scenario
+2026-11-01,Tata Motors,forecast,48143,47109,47109,100.0,True,True,True,12267,11233,11233,7.0,False,0,No gap,scenario
+2026-11-01,Mahindra,forecast,43564,42193,42193,100.0,True,True,True,11536,10165,10165,7.0,False,0,No gap,scenario
+2026-12-01,Tata Motors,forecast,59107,61666,56878,92.2,False,False,False,11233,9004,13792,4.6,True,0,Capacity (demand above line capacity),scenario
+2026-12-01,Mahindra,forecast,54615,57194,52753,92.2,False,False,False,10165,8303,12744,4.6,True,0,Capacity (demand above line capacity),scenario
+2027-01-01,Tata Motors,forecast,49162,51629,51629,100.0,True,True,True,9004,11471,11471,7.0,False,0,No gap,scenario
+2027-01-01,Mahindra,forecast,48182,51121,51121,100.0,True,True,True,8303,11242,11242,7.0,False,0,No gap,scenario
+2027-02-01,Tata Motors,forecast,53449,54449,54449,100.0,True,False,False,11471,12471,12471,7.0,False,0,No gap,scenario
+2027-02-01,Mahindra,forecast,50911,51548,51548,100.0,True,False,False,11242,11879,11879,7.0,False,0,No gap,scenario
+2027-03-01,Tata Motors,forecast,52119,51809,51809,100.0,True,True,True,12471,12161,12161,7.0,False,0,No gap,scenario
+2027-03-01,Mahindra,forecast,51278,51364,51364,100.0,True,True,True,11879,11965,11965,7.0,False,0,No gap,scenario
+2027-04-01,Tata Motors,forecast,47009,45817,45817,100.0,True,True,True,12161,10969,10969,7.0,False,0,No gap,scenario
+2027-04-01,Mahindra,forecast,47296,46367,46367,100.0,True,True,True,11965,11036,11036,7.0,False,0,No gap,scenario
+2027-05-01,Tata Motors,forecast,44585,44019,44019,100.0,True,True,True,10969,10403,10403,7.0,False,0,No gap,scenario
+2027-05-01,Mahindra,forecast,46899,46806,46806,100.0,True,True,True,11036,10943,10943,7.0,False,0,No gap,scenario
