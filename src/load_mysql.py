@@ -59,8 +59,12 @@ def main():
     # 2. Read the clean data
     oem = pd.read_csv(CLEAN / "oem_month.csv", parse_dates=["month"])
     makers = pd.read_csv(CLEAN / "vahan_maker_month.csv", parse_dates=["month"])
+    forecast = pd.read_csv(ROOT / "data" / "derived" / "forecast.csv", parse_dates=["month"])
+    supply = pd.read_csv(ROOT / "data" / "scenario" / "supply_oem_month.csv", parse_dates=["month"])
+    supplier = pd.read_csv(ROOT / "data" / "scenario" / "supplier_month.csv", parse_dates=["month"])
 
-    dim_month = month_table(makers["month"])
+    # dim_month covers history AND the forecast months
+    dim_month = month_table(pd.concat([makers["month"], forecast["month"], supply["month"]]))
     dim_oem = pd.DataFrame({"oem_name": sorted(oem["oem"].unique())})
     dim_oem.insert(0, "oem_id", range(1, len(dim_oem) + 1))
 
@@ -70,13 +74,21 @@ def main():
                    [["month_id", "oem_id", "registrations", "share_of_industry_pct", "data_label"]])
     fact_maker = (makers.assign(month_id=month_id(makers["month"]))
                         [["month_id", "maker", "registrations", "data_label"]])
+    with_ids = lambda df: (df.assign(month_id=month_id(df["month"]))
+                             .merge(dim_oem, left_on="oem", right_on="oem_name")
+                             .drop(columns=["month", "oem", "oem_name"]))
+    fact_forecast = with_ids(forecast)
+    fact_supply = with_ids(supply)
+    fact_supplier = supplier.assign(month_id=month_id(supplier["month"])).drop(columns=["month"])
 
     # 3. Rebuild tables and load
     with engine.begin() as conn:
         for stmt in sql_statements(SQL / "schema.sql"):
             conn.execute(text(stmt))
     for name, df in [("dim_month", dim_month), ("dim_oem", dim_oem),
-                     ("fact_oem_registrations", fact_oem), ("fact_maker_registrations", fact_maker)]:
+                     ("fact_oem_registrations", fact_oem), ("fact_maker_registrations", fact_maker),
+                     ("fact_forecast", fact_forecast), ("fact_supply_oem", fact_supply),
+                     ("fact_supplier", fact_supplier)]:
         df.to_sql(name, engine, if_exists="append", index=False)
         print(f"Loaded {name}: {len(df)} rows")
 
