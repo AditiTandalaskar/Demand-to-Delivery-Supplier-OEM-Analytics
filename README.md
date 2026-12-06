@@ -70,8 +70,13 @@ reports/        charts and screenshots
    ```
    python -m pip install -r requirements.txt
    ```
-3. Copy `.env.example` to `.env` and add your free FRED API key.
-4. Run the notebooks in order (`01_` → `05_`).
+3. Copy `.env.example` to `.env` and add your free FRED API key and MySQL login.
+4. Run the pipeline in order:
+   ```
+   python src/clean_vahan.py     # raw VAHAN files -> clean CSVs + checks + cleaning log
+   python src/load_mysql.py      # clean CSVs -> MySQL star schema + SQL checks
+   ```
+   `notebooks/01_collect_fred.ipynb` shows the FRED API collection step.
 
 ---
 

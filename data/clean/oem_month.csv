@@ -1,0 +1,142 @@
+month,oem,registrations,share_of_industry_pct,data_label
+2023-01-01,Industry total,348975,100.0,public
+2023-02-01,Industry total,292288,100.0,public
+2023-03-01,Industry total,333325,100.0,public
+2023-04-01,Industry total,283317,100.0,public
+2023-05-01,Industry total,298043,100.0,public
+2023-06-01,Industry total,293247,100.0,public
+2023-07-01,Industry total,278852,100.0,public
+2023-08-01,Industry total,308307,100.0,public
+2023-09-01,Industry total,325671,100.0,public
+2023-10-01,Industry total,349506,100.0,public
+2023-11-01,Industry total,366104,100.0,public
+2023-12-01,Industry total,291717,100.0,public
+2024-01-01,Industry total,389726,100.0,public
+2024-02-01,Industry total,322484,100.0,public
+2024-03-01,Industry total,310813,100.0,public
+2024-04-01,Industry total,327768,100.0,public
+2024-05-01,Industry total,295173,100.0,public
+2024-06-01,Industry total,275718,100.0,public
+2024-07-01,Industry total,313007,100.0,public
+2024-08-01,Industry total,303155,100.0,public
+2024-09-01,Industry total,268622,100.0,public
+2024-10-01,Industry total,481175,100.0,public
+2024-11-01,Industry total,323196,100.0,public
+2024-12-01,Industry total,290036,100.0,public
+2025-01-01,Industry total,458993,100.0,public
+2025-02-01,Industry total,295512,100.0,public
+2025-03-01,Industry total,339533,100.0,public
+2025-04-01,Industry total,345223,100.0,public
+2025-05-01,Industry total,297313,100.0,public
+2025-06-01,Industry total,291105,100.0,public
+2025-07-01,Industry total,316065,100.0,public
+2025-08-01,Industry total,313630,100.0,public
+2025-09-01,Industry total,296400,100.0,public
+2025-10-01,Industry total,550253,100.0,public
+2025-11-01,Industry total,393539,100.0,public
+2025-12-01,Industry total,372709,100.0,public
+2026-01-01,Industry total,509354,100.0,public
+2026-02-01,Industry total,378213,100.0,public
+2026-03-01,Industry total,430134,100.0,public
+2026-04-01,Industry total,392397,100.0,public
+2026-05-01,Industry total,381479,100.0,public
+2026-06-01,Industry total,385561,100.0,public
+2026-07-01,Industry total,388493,100.0,public
+2026-08-01,Industry total,376612,100.0,public
+2026-09-01,Industry total,401706,100.0,public
+2026-10-01,Industry total,480278,100.0,public
+2026-11-01,Industry total,440508,100.0,public
+2023-01-01,Mahindra,34536,9.9,public
+2023-02-01,Mahindra,29825,10.2,public
+2023-03-01,Mahindra,32435,9.73,public
+2023-04-01,Mahindra,30117,10.63,public
+2023-05-01,Mahindra,33196,11.14,public
+2023-06-01,Mahindra,30405,10.37,public
+2023-07-01,Mahindra,28872,10.35,public
+2023-08-01,Mahindra,31179,10.11,public
+2023-09-01,Mahindra,33340,10.24,public
+2023-10-01,Mahindra,36137,10.34,public
+2023-11-01,Mahindra,40811,11.15,public
+2023-12-01,Mahindra,32059,10.99,public
+2024-01-01,Mahindra,42446,10.89,public
+2024-02-01,Mahindra,38648,11.98,public
+2024-03-01,Mahindra,38797,12.48,public
+2024-04-01,Mahindra,37730,11.51,public
+2024-05-01,Mahindra,33725,11.43,public
+2024-06-01,Mahindra,36159,13.11,public
+2024-07-01,Mahindra,39192,12.52,public
+2024-08-01,Mahindra,39643,13.08,public
+2024-09-01,Mahindra,35119,13.07,public
+2024-10-01,Mahindra,60896,12.66,public
+2024-11-01,Mahindra,44725,13.84,public
+2024-12-01,Mahindra,36368,12.54,public
+2025-01-01,Mahindra,53629,11.68,public
+2025-02-01,Mahindra,41408,14.01,public
+2025-03-01,Mahindra,47813,14.08,public
+2025-04-01,Mahindra,50506,14.63,public
+2025-05-01,Mahindra,45606,15.34,public
+2025-06-01,Mahindra,42535,14.61,public
+2025-07-01,Mahindra,43039,13.62,public
+2025-08-01,Mahindra,44668,14.24,public
+2025-09-01,Mahindra,39664,13.38,public
+2025-10-01,Mahindra,71394,12.97,public
+2025-11-01,Mahindra,57203,14.54,public
+2025-12-01,Mahindra,49766,13.35,public
+2026-01-01,Mahindra,65740,12.91,public
+2026-02-01,Mahindra,55811,14.76,public
+2026-03-01,Mahindra,65213,15.16,public
+2026-04-01,Mahindra,57519,14.66,public
+2026-05-01,Mahindra,52075,13.65,public
+2026-06-01,Mahindra,54802,14.21,public
+2026-07-01,Mahindra,56507,14.55,public
+2026-08-01,Mahindra,51324,13.63,public
+2026-09-01,Mahindra,58226,14.49,public
+2026-10-01,Mahindra,65544,13.65,public
+2026-11-01,Mahindra,61799,14.03,public
+2023-01-01,Tata Motors,47432,13.59,public
+2023-02-01,Tata Motors,40490,13.85,public
+2023-03-01,Tata Motors,47211,14.16,public
+2023-04-01,Tata Motors,43069,15.2,public
+2023-05-01,Tata Motors,43406,14.56,public
+2023-06-01,Tata Motors,40964,13.97,public
+2023-07-01,Tata Motors,39892,14.31,public
+2023-08-01,Tata Motors,40316,13.08,public
+2023-09-01,Tata Motors,40237,12.36,public
+2023-10-01,Tata Motors,49552,14.18,public
+2023-11-01,Tata Motors,56258,15.37,public
+2023-12-01,Tata Motors,45790,15.7,public
+2024-01-01,Tata Motors,54923,14.09,public
+2024-02-01,Tata Motors,46466,14.41,public
+2024-03-01,Tata Motors,45976,14.79,public
+2024-04-01,Tata Motors,47697,14.55,public
+2024-05-01,Tata Motors,42890,14.53,public
+2024-06-01,Tata Motors,38704,14.04,public
+2024-07-01,Tata Motors,45044,14.39,public
+2024-08-01,Tata Motors,40537,13.37,public
+2024-09-01,Tata Motors,33504,12.47,public
+2024-10-01,Tata Motors,67725,14.07,public
+2024-11-01,Tata Motors,45437,14.06,public
+2024-12-01,Tata Motors,39584,13.65,public
+2025-01-01,Tata Motors,57099,12.44,public
+2025-02-01,Tata Motors,39873,13.49,public
+2025-03-01,Tata Motors,50385,14.84,public
+2025-04-01,Tata Motors,46106,13.36,public
+2025-05-01,Tata Motors,38504,12.95,public
+2025-06-01,Tata Motors,36244,12.45,public
+2025-07-01,Tata Motors,41178,13.03,public
+2025-08-01,Tata Motors,39758,12.68,public
+2025-09-01,Tata Motors,43398,14.64,public
+2025-10-01,Tata Motors,78811,14.32,public
+2025-11-01,Tata Motors,56483,14.35,public
+2025-12-01,Tata Motors,55176,14.8,public
+2026-01-01,Tata Motors,67941,13.34,public
+2026-02-01,Tata Motors,58893,15.57,public
+2026-03-01,Tata Motors,68825,16.0,public
+2026-04-01,Tata Motors,59156,15.08,public
+2026-05-01,Tata Motors,55418,14.53,public
+2026-06-01,Tata Motors,56612,14.68,public
+2026-07-01,Tata Motors,57925,14.91,public
+2026-08-01,Tata Motors,57586,15.29,public
+2026-09-01,Tata Motors,57209,14.24,public
+2026-10-01,Tata Motors,73493,15.3,public
+2026-11-01,Tata Motors,65714,14.92,public
