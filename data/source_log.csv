@@ -1,1 +1,3 @@
 source,what_it_gives,file_name,date_downloaded,period_covered,unit,label,link,notes
+VAHAN dashboard,Monthly MOTOR CAR registrations by maker,vahan_motorcar_maker_month_2023-2026.xlsx (4 files),2026-12-02,Jan 2023 - Dec 2026,vehicles,public,https://vahan.parivahan.gov.in/vahan4dashboard/vahan/dashboardview.xhtml,Dec 2026 incomplete - drop in cleaning
+FRED API,India passenger car registrations index (OECD) series INDSLRTCR03IXOBSAM,fred_INDSLRTCR03IXOBSAM_<2026-12-06>.json/.csv,2026-12-06,2015 - early 2022,index,public,https://fred.stlouisfed.org/data/INDSLRTCR03IXOBSAM,Values arrive as text - converted to numbers
