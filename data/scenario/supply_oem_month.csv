@@ -45,10 +45,10 @@ month,oem,demand_source,discs_needed,discs_ordered,discs_received,fill_rate_pct,
 2026-10-01,Mahindra,actual,49439,51154,51154,100.0,True,False,False,9821,11536,11536,7.0,False,0,No gap,scenario
 2026-11-01,Tata Motors,forecast,48143,47109,47109,100.0,True,True,True,12267,11233,11233,7.0,False,0,No gap,scenario
 2026-11-01,Mahindra,forecast,43564,42193,42193,100.0,True,True,True,11536,10165,10165,7.0,False,0,No gap,scenario
-2026-12-01,Tata Motors,forecast,59107,61666,56878,92.2,False,False,False,11233,9004,13792,4.6,True,0,Capacity (demand above line capacity),scenario
-2026-12-01,Mahindra,forecast,54615,57194,52753,92.2,False,False,False,10165,8303,12744,4.6,True,0,Capacity (demand above line capacity),scenario
+2026-12-01,Tata Motors,forecast,59106,61664,56877,92.2,False,False,False,11233,9004,13791,4.6,True,0,Capacity (demand above line capacity),scenario
+2026-12-01,Mahindra,forecast,54615,57194,52754,92.2,False,False,False,10165,8304,12744,4.6,True,0,Capacity (demand above line capacity),scenario
 2027-01-01,Tata Motors,forecast,49162,51629,51629,100.0,True,True,True,9004,11471,11471,7.0,False,0,No gap,scenario
-2027-01-01,Mahindra,forecast,48182,51121,51121,100.0,True,True,True,8303,11242,11242,7.0,False,0,No gap,scenario
+2027-01-01,Mahindra,forecast,48181,51119,51119,100.0,True,True,True,8304,11242,11242,7.0,False,0,No gap,scenario
 2027-02-01,Tata Motors,forecast,53449,54449,54449,100.0,True,False,False,11471,12471,12471,7.0,False,0,No gap,scenario
 2027-02-01,Mahindra,forecast,50911,51548,51548,100.0,True,False,False,11242,11879,11879,7.0,False,0,No gap,scenario
 2027-03-01,Tata Motors,forecast,52119,51809,51809,100.0,True,True,True,12471,12161,12161,7.0,False,0,No gap,scenario
