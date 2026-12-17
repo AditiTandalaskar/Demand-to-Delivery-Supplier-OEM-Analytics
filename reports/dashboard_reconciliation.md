@@ -14,4 +14,4 @@ Every card on the Power BI dashboard, recalculated directly in MySQL by `src/rec
 | 3 Risk | Months with a shortage | 6 |
 | 3 Risk | Lowest OEM stock cover (days) | 2.1 |
 
-Checked against the Power BI cards by hand: fill in the result (for example: all 9 cards match).
+Checked against the Power BI cards by hand on 17 Dec 2026: **all 9 cards match** (Tata 679K and Mahindra 645K are the card's rounded display of 678,772 and 644,560).
